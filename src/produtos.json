@@ -22,7 +22,8 @@
         "Carregador turbo de 30W",
         "Cabo de 60W no mesmo kit",
         "Venda direta da loja, com envio de Guarulhos"
-      ]
+      ],
+      "video": "kit-carregador"
     },
     {
       "slug": "utensilios-de-silicone",
@@ -46,7 +47,8 @@
         "12 utensílios no kit",
         "Silicone com cabo de madeira",
         "Venda direta da loja, com envio de Guarulhos"
-      ]
+      ],
+      "video": "utensilios-silicone"
     },
     {
       "slug": "copo-termico-inox",
@@ -70,7 +72,8 @@
         "Copo térmico em inox",
         "Capacidade de 1,2 litro",
         "Vem com tampa e canudo"
-      ]
+      ],
+      "video": "copo-termico"
     },
     {
       "slug": "luminarias-com-sensor",
@@ -94,7 +97,8 @@
         "Kit com 2 luminárias de LED",
         "Sensor de movimento: acendem quando alguém passa",
         "Venda direta da loja, com envio de Guarulhos"
-      ]
+      ],
+      "video": "luminarias-sensor"
     },
     {
       "slug": "mop-giratorio-14l",
@@ -136,7 +140,8 @@
         "Molha, centrifuga e passa sem molhar a mão",
         "Refil de microfibra que alcança embaixo dos móveis",
         "Já vem com 2 refis"
-      ]
+      ],
+      "video": "mop-giratorio"
     },
     {
       "slug": "espremedor-eletrico-usb",
@@ -176,7 +181,8 @@
         "Encaixou a fruta, apertou o botão: o suco sai",
         "Recarregável por USB, sem fio na hora de usar",
         "Desmonta para lavar"
-      ]
+      ],
+      "video": "espremedor-eletrico"
     },
     {
       "slug": "picador-eletrico-inox",
@@ -209,7 +215,8 @@
         "Tigela de 2 ou 3 litros",
         "Pica cebola, alho, legume e carne",
         "Sem faca e sem bagunça na bancada"
-      ]
+      ],
+      "video": "picador-eletrico"
     }
   ]
 }

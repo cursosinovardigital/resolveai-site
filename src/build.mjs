@@ -354,11 +354,33 @@ ${topo(pre, false)}
             <p class="nota">Link de afiliado: a compra, o pagamento e o envio são feitos pela Shopee, e a ResolveAí pode receber comissão.</p>
           </div>`}
           <div class="selos">${selos.map(([ic, t, d]) => `<div>${ic}<span><b>${esc(t)}</b><br>${esc(d)}</span></div>`).join('')}</div>
-          <p class="demo">Quer ver em uso? As demonstrações em vídeo estão no <a class="link" href="${loja.redes[1].url}" target="_blank" rel="noopener">TikTok ${loja.redes[1].usuario}</a> e no <a class="link" href="${loja.redes[0].url}" target="_blank" rel="noopener">Instagram ${loja.redes[0].usuario}</a>.</p>
+          ${p.video ? `<p class="demo"><a class="link" href="#video">${I.seta.replace('<path d="M5 12h14M13 6l6 6-6 6"/>', '<path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/>')}Ver o vídeo do produto</a></p>` : ''}
+          <p class="demo">Mais demonstrações no <a class="link" href="${loja.redes[1].url}" target="_blank" rel="noopener">TikTok ${loja.redes[1].usuario}</a> e no <a class="link" href="${loja.redes[0].url}" target="_blank" rel="noopener">Instagram ${loja.redes[0].usuario}</a>.</p>
         </div>
       </div>
     </div>
   </section>
+
+  ${p.video ? `<section class="secao video-produto" id="video" aria-labelledby="titulo-video">
+    <div class="wrap">
+      <div class="grade">
+        <div class="player">
+          <video src="${pre}assets/video/${p.video}.mp4" poster="${pre}assets/video/${p.video}-capa.webp" preload="none" playsinline width="720" height="1280" aria-label="Vídeo de demonstração: ${esc(p.nome)}"></video>
+          <button class="play" type="button" aria-label="Assistir ao vídeo de ${esc(p.nome)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+        </div>
+        <div>
+          <span class="olho">Veja em uso</span>
+          <h2 id="titulo-video">${esc(p.nome)} na prática.</h2>
+          <p>${esc(p.curto)} No vídeo, a apresentadora da ResolveAí mostra como ele funciona.</p>
+          <div class="hero-acoes">
+            ${proprio
+              ? `<a class="btn btn--grande" href="${loja.whatsapp ? wa(msgBase) : '#whatsapp-nao-configurado'}" data-wa>${marcaSvg('whatsapp')}Comprar pelo WhatsApp</a>`
+              : `<a class="btn btn--grande" href="${p.link}" target="_blank" rel="sponsored noopener">Comprar na Shopee${I.externo}</a>`}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>` : ''}
 
   <section class="secao fundo-2 veja" aria-labelledby="titulo-veja">
     <div class="wrap">

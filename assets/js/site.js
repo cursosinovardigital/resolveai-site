@@ -111,3 +111,14 @@
     aviso.hidden = false; clearTimeout(t); t = setTimeout(() => { aviso.hidden = true; }, 4200);
   });
 })();
+
+// Player do vídeo do produto: botão grande de play, controles nativos depois do primeiro toque.
+(() => {
+  document.querySelectorAll('.player').forEach(pl => {
+    const v = pl.querySelector('video'), b = pl.querySelector('.play');
+    if (!v || !b) return;
+    b.addEventListener('click', () => { v.controls = true; v.play(); });
+    v.addEventListener('play', () => pl.classList.add('tocando'));
+    v.addEventListener('ended', () => { pl.classList.remove('tocando'); v.controls = false; v.load(); });
+  });
+})();
