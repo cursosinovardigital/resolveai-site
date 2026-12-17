@@ -348,3 +348,4 @@ main > section { position: relative; }
 .aviso-wa code { background: rgba(255, 255, 255, .12); padding: 1px 6px; border-radius: 6px; }
 .rede > span:last-child { min-width: 0; }
 .rede span span { overflow-wrap: anywhere; }
+.link svg { width: 18px; height: 18px; flex: none; }
