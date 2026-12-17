@@ -1,0 +1,215 @@
+{
+  "produtos": [
+    {
+      "slug": "kit-carregador-turbo",
+      "tipo": "proprio",
+      "nome": "Kit carregador turbo 30W + cabo 60W",
+      "curto": "Carregador turbo de 30W com cabo de 60W no mesmo kit.",
+      "preco": 59.9,
+      "palavra": "CARREGADOR",
+      "categoria": "Celular",
+      "fotos": [
+        {
+          "arq": "carregador",
+          "larguras": [
+            480,
+            704
+          ],
+          "alt": "Kit carregador turbo 30W com cabo 60W na mão da apresentadora da ResolveAí"
+        }
+      ],
+      "beneficios": [
+        "Carregador turbo de 30W",
+        "Cabo de 60W no mesmo kit",
+        "Venda direta da loja, com envio de Guarulhos"
+      ]
+    },
+    {
+      "slug": "utensilios-de-silicone",
+      "tipo": "proprio",
+      "nome": "Kit 12 utensílios de silicone com cabo de madeira",
+      "curto": "12 utensílios de silicone com cabo de madeira.",
+      "preco": 54.9,
+      "palavra": "SILICONE",
+      "categoria": "Cozinha",
+      "fotos": [
+        {
+          "arq": "silicone",
+          "larguras": [
+            480,
+            720
+          ],
+          "alt": "Espátula do kit de utensílios de silicone com cabo de madeira"
+        }
+      ],
+      "beneficios": [
+        "12 utensílios no kit",
+        "Silicone com cabo de madeira",
+        "Venda direta da loja, com envio de Guarulhos"
+      ]
+    },
+    {
+      "slug": "copo-termico-inox",
+      "tipo": "proprio",
+      "nome": "Copo térmico inox 1,2L com tampa e canudo",
+      "curto": "Copo térmico de inox com 1,2 litro, tampa e canudo.",
+      "preco": 59.9,
+      "palavra": "COPO",
+      "categoria": "Dia a dia",
+      "fotos": [
+        {
+          "arq": "copo",
+          "larguras": [
+            480,
+            720
+          ],
+          "alt": "Copo térmico inox de 1,2 litro com alça, tampa e canudo"
+        }
+      ],
+      "beneficios": [
+        "Copo térmico em inox",
+        "Capacidade de 1,2 litro",
+        "Vem com tampa e canudo"
+      ]
+    },
+    {
+      "slug": "luminarias-com-sensor",
+      "tipo": "proprio",
+      "nome": "Kit 2 luminárias LED com sensor de movimento",
+      "curto": "Duas luminárias de LED que acendem quando alguém passa.",
+      "preco": 49.9,
+      "palavra": "LUMINÁRIA",
+      "categoria": "Casa",
+      "fotos": [
+        {
+          "arq": "luminarias",
+          "larguras": [
+            480,
+            720
+          ],
+          "alt": "Duas luminárias LED com sensor de movimento, uma em cada mão"
+        }
+      ],
+      "beneficios": [
+        "Kit com 2 luminárias de LED",
+        "Sensor de movimento: acendem quando alguém passa",
+        "Venda direta da loja, com envio de Guarulhos"
+      ]
+    },
+    {
+      "slug": "mop-giratorio-14l",
+      "tipo": "afiliado",
+      "nome": "Mop giratório 14L com 2 refis",
+      "curto": "Balde de 14 litros com centrífuga de inox e 2 refis de microfibra.",
+      "preco": 72.9,
+      "palavra": "MOP",
+      "categoria": "Limpeza",
+      "link": "https://s.shopee.com.br/5fr9KPnLNg",
+      "fotos": [
+        {
+          "arq": "mop-uso",
+          "larguras": [
+            480,
+            720
+          ],
+          "alt": "Mop giratório sendo centrifugado no balde preto e vermelho"
+        },
+        {
+          "arq": "mop-pecas",
+          "larguras": [
+            480,
+            600
+          ],
+          "alt": "Peças do mop giratório: balde, cabo, cesto de inox e refis"
+        },
+        {
+          "arq": "mop-slide-4",
+          "larguras": [
+            640,
+            1080
+          ],
+          "alt": "Mop giratório com os dois refis de microfibra"
+        }
+      ],
+      "beneficios": [
+        "Balde de 14 litros com centrífuga de inox",
+        "Molha, centrifuga e passa sem molhar a mão",
+        "Refil de microfibra que alcança embaixo dos móveis",
+        "Já vem com 2 refis"
+      ]
+    },
+    {
+      "slug": "espremedor-eletrico-usb",
+      "tipo": "afiliado",
+      "nome": "Espremedor elétrico USB",
+      "curto": "Encaixa a fruta, aperta um botão e o suco está pronto.",
+      "preco": 62.99,
+      "palavra": "SUCO",
+      "categoria": "Cozinha",
+      "link": "https://s.shopee.com.br/qltZZZnrS",
+      "fotos": [
+        {
+          "arq": "espremedor-2",
+          "larguras": [
+            480,
+            800
+          ],
+          "alt": "Espremedor elétrico USB com cabo, frutas e copo de suco"
+        },
+        {
+          "arq": "espremedor-1",
+          "larguras": [
+            480,
+            496
+          ],
+          "alt": "Espremedor elétrico servindo suco de laranja no copo"
+        },
+        {
+          "arq": "espremedor-3",
+          "larguras": [
+            320
+          ],
+          "alt": "Mão encaixando laranja no espremedor elétrico"
+        }
+      ],
+      "beneficios": [
+        "Encaixou a fruta, apertou o botão: o suco sai",
+        "Recarregável por USB, sem fio na hora de usar",
+        "Desmonta para lavar"
+      ]
+    },
+    {
+      "slug": "picador-eletrico-inox",
+      "tipo": "afiliado",
+      "nome": "Picador elétrico inox 2L/3L",
+      "curto": "Cebola, alho, legume e carne processados em segundos.",
+      "preco": 89,
+      "palavra": "PICADOR",
+      "categoria": "Cozinha",
+      "link": "https://s.shopee.com.br/4B2LXQBtrW",
+      "fotos": [
+        {
+          "arq": "picador-2",
+          "larguras": [
+            480,
+            800
+          ],
+          "alt": "Picador elétrico inox sendo montado sobre a bancada"
+        },
+        {
+          "arq": "picador-1",
+          "larguras": [
+            480,
+            651
+          ],
+          "alt": "Picador elétrico inox com legumes e carne ao lado"
+        }
+      ],
+      "beneficios": [
+        "Tigela de 2 ou 3 litros",
+        "Pica cebola, alho, legume e carne",
+        "Sem faca e sem bagunça na bancada"
+      ]
+    }
+  ]
+}
