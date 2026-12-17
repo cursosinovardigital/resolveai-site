@@ -14,7 +14,7 @@ export const loja = {
   // >>> TROCAR AQUI <<<  WhatsApp da loja, só números, com DDI e DDD.
   // Exemplo de formato: '5511900000000'. Enquanto estiver vazio, os botões
   // "Comprar" apontam para um aviso de "WhatsApp não configurado".
-  whatsapp: '',
+  whatsapp: '5511919912900', // (11) 91991-2900
 
   // >>> TROCAR AQUI <<<  Chave Pix da loja (aparece em "Como funciona").
   // Vazio = o site diz que a chave é enviada no WhatsApp ao fechar o pedido.
